@@ -1,0 +1,358 @@
+*{
+    
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+
+#header{
+    height: 8%;
+    width: 100%;
+    background-color: rgb(102, 24, 236);
+    position: fixed;
+    /* top: 0;
+    left: 0;
+    z-index: 1000; */
+    display: flex;
+    align-items: center;
+
+}
+
+.text{  
+    color: rgb(132, 234, 55);
+    margin: 10px;
+    margin-left: 200px;
+    margin-right: 100px;
+    font-size: 30px;
+    font-weight: 10px;
+    cursor: pointer;
+}
+.text:hover{
+    color: lightblue;
+}
+.SearchBar{
+    display: flex;
+    background-color: white;
+    height: 35px;
+    width: 500px;
+    border-radius: 5px;
+    margin-left: 70px;
+    align-items: center;
+    cursor: pointer;
+}
+.SearchBar:hover{
+    background-color: lightblue;
+}
+#box{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(249, 248, 248);
+    height: 20px;
+    margin-top: 7px;
+    margin-left: 7px;
+   
+}
+#box.p{
+    color: antiquewhite;
+}
+.searchicon{
+    align-items: center;
+    font-size: 23px;
+    background-color: white;
+    border-radius: 5px;
+}
+#box1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 5px;
+    color: rgb(1, 18, 1);
+}
+.Favourite{
+    cursor: pointer;
+    font-size: 23px;
+    margin-left: 50px;
+    padding: 3px;
+    border-radius: 7px;
+}
+.World{
+     font-size: 23px;
+     margin-left: 12px;
+     padding: 3px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.Favourite:hover{
+    background-color: lightblue;
+}
+.World:hover{
+    background-color: lightblue;
+}
+.Contact{
+    padding: 10px 20px;
+    color: rgb(185, 184, 184);
+    text-align: center;
+    margin-left: 100px;
+    
+}
+
+.Login{
+    padding: 10px;
+    border-radius: 3px;
+    margin-left: 50px;
+    align-items: center;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.Login:hover{
+    background-color: lightblue;
+}
+.head{
+    margin-left: 10px;
+}
+#page1{
+    height: 92%;
+    width: 100%;
+    background-color: hsl(0, 50%, 99%);
+    display: flex;
+}
+#leftcategories {
+    height: 100%;
+    width: 20%;
+    background-color: white(129, 129, 133); 
+    display: flex;          
+    align-items: center;  
+    height: 100%;
+    width: 20%;
+    background-color: white129, 129, 133;
+    padding: 20px;  
+}
+
+#leftcategories p.category-title {
+    margin-bottom: 500px;
+    color: rgb(0, 5, 6);  
+    font-size: 22px;   
+    
+}
+
+.category-list {
+    margin-top: 20px;
+    padding: 0;
+    margin-bottom: 100px;
+    cursor: pointer;
+}
+
+.category-list li {
+    padding: 5px 0;
+    color: rgb(17, 12, 162);   
+    font-size: 18px;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.category-list li:hover{
+    background-color: lightblue;
+}
+#box2{
+    flex:1;
+    height: 100%;
+    width: 100%;
+    background-color: rgb(252, 251, 251);
+    color: rgb(69, 67, 67);
+    padding-top: 220px; /* pushes content down */
+    padding-left: 20px; /* optional: spacing from left */
+    padding-right: 20px;
+    padding-bottom: 10px;
+}
+#box2 h1{
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+#box2 p{
+    font-size: 23px;
+    margin-bottom: 50px;
+    font-weight: 100px;
+
+}
+.highlight {
+  color: rgb(102, 24, 236); 
+}
+#option{
+    color: rgb(255, 255, 255);
+    color: white(250, 251, 251);
+    margin-left: 20px;
+    background-color: rgb(102, 24, 236);
+    padding: 12px 23px;
+    font-size: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    font-weight: 500px;
+    cursor: pointer;
+}
+#option:hover{
+    background-color: #0603b8;
+}
+#box3{
+    flex:1;
+    height: 100%;
+    width: 100%;
+    background-color: white(237, 240, 238);
+    color: rgb(254, 254, 254);
+}
+#box3 img{
+    margin-top: 70px;
+    height: 90%;
+    width: 90%;
+    object-fit: contain;
+    margin-left: 20px;
+}
+#page2{
+    height: 92%;
+    width: 100%;
+    background-color: white(242, 238, 243);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #ffffff;
+} 
+#page2 p{
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 25px;
+    color:  #060606;
+    font-weight: 10px;
+}
+.intro{
+    color: #5656ea;
+    font-size: 25px;
+    padding-bottom: 20px;
+    font-weight: 550;
+}
+.icon{
+    position: relative;
+    top: -15px;
+}
+#Books{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 15px;
+    margin-right: 220px;
+    margin-top: 20px;
+    margin-left: 200px;
+    border-radius: 10px;
+    background-position: left;
+    background-size: cover;
+}
+.book{
+    height: 300px;
+    width: 350px;
+    background-color: #2d2dff;
+    color: rgb(188, 35, 35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-weight: 500;
+    margin-left: 18px;
+    overflow: hidden;
+}
+.book:nth-child(1){
+    background-color: rgb(143, 220, 12);
+}
+.book:nth-child(2){
+    background-color: rgb(19, 135, 198);
+}
+.book:nth-child(3){
+    background-color: rgb(241, 176, 95);
+}
+.book:nth-child(4){
+    background-color: rgb(168, 21, 112);
+}
+.book:nth-child(5){
+    background-color: rgb(224, 18, 18);
+}
+.book:nth-child(6){
+    background-color: rgb(179, 179, 162);
+}
+.book:nth-child(7){
+    background-color: rgb(18, 177, 148);
+}
+.book:nth-child(8){
+    background-color: rgb(8, 18, 83);
+}
+.book:nth-child(1) .book-pic{
+    background-image: url("1c7a5245e_1208.jpg");
+}
+.book:nth-child(2) .book-pic{
+    background-image: url("https://wafilife-media.wafilife.com/uploads/2017/02/paradoxical-sajid-1.jpg");
+}
+.book:nth-child(3) .book-pic{
+    background-image: url("https://static-01.daraz.com.bd/p/d67d03ee325ba2ad8ce464731cecfbf8.jpg.jpg");
+}
+.book:nth-child(4) .book-pic{
+    background-image: url("Screenshot 2026-02-11 145206.png");
+}
+.book:nth-child(5) .book-pic{
+    background-image: url("https://m.media-amazon.com/images/I/61OEXHOwmUL._AC_UF1000,1000_QL80_.jpg.jpg");
+}
+.book:nth-child(6) .book-pic{
+    background-image: url("Screenshot 2026-02-11 152018.png");
+}
+.book:nth-child(7) .book-pic{
+    background-image: url("https://assets.vogue.in/photos/65d5f0fd6c51252171afab6a/master/w_1600%2Cc_limit/91fqGQka58L._AC_UF1000%2C1000_QL80_.jpg.jpg");
+}
+.book:nth-child(8) .book-pic{
+    background-image: url("61XCKrW7dXL._UF1000,1000_QL80_.jpg");
+}
+.book-pic{
+    background-size: contain;
+    background-position: left;
+    width: 50%;
+    height: 100%;
+
+}
+.book {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.book:hover {
+    transform: translateY(-12px) scale(1.02); 
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.4); 
+}
+.book-details{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+.book-details h1{
+    margin-top: 25px;
+    /* display: flex; */
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 10px;
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#page3{
+    height: 92%;
+    width: 100%;
+    background-color: white;
+}
